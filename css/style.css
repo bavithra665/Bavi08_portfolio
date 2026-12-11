@@ -9209,6 +9209,42 @@ textarea.form-control {
     .ftco-footer-social li a:hover {
       color: #fff; }
 
+.hero-social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 42px 0 20px;
+  padding: 0; }
+  .hero-social-links li {
+    margin: 0; }
+  .hero-social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #ffbd39;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    font-size: 19px;
+    -webkit-transition: 0.25s;
+    -o-transition: 0.25s;
+    transition: 0.25s; }
+    .hero-social-links a:hover, .hero-social-links a:focus {
+      background: #ffbd39;
+      color: #000;
+      box-shadow: 0 0 12px rgba(255, 189, 57, 0.45); }
+    .hero-social-links a .leetcode-mark {
+      font-family: "Poppins", Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700; }
+
+.hero-social-links,
+.hero-social-links + p {
+  position: relative;
+  top: 60px; }
+
 .footer-small-nav > li {
   display: inline-block; }
   .footer-small-nav > li a {

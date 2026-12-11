@@ -1395,6 +1395,44 @@ textarea.form-control {
 		}
 	}
 }
+.hero-social-links{
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 42px 0 20px;
+	padding: 0;
+	li{
+		margin: 0;
+	}
+	a{
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 44px;
+		border: 1px solid $primary;
+		border-radius: 50%;
+		background: rgba($white,.06);
+		color: $white;
+		font-size: 19px;
+		@include transition(.25s);
+		&:hover, &:focus{
+			background: $primary;
+			color: $black;
+			box-shadow: 0 0 12px rgba($primary,.45);
+		}
+		.leetcode-mark{
+			font-family: $font-primary;
+			font-size: 12px;
+			font-weight: 700;
+		}
+	}
+}
+.hero-social-links,
+.hero-social-links + p{
+	position: relative;
+	top: 60px;
+}
 .footer-small-nav {
 	> li {
 		display: inline-block;
