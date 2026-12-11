@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Certificate | Bavithra R</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css?v=20261210-12">
+  </head>
+  <body class="project-details-page">
+    <header class="project-details-nav">
+      <a href="index.html" class="project-details-brand">Bavithra R</a>
+      <a href="index.html#certifications-section" class="project-back-link">← Back to Certifications</a>
+    </header>
+
+    <main class="container project-details-container">
+      <section class="project-detail certificate-viewer">
+        <p class="project-category">Certification</p>
+        <h1 id="certificate-title">Certificate</h1>
+        <img id="certificate-image" class="certificate-viewer-image" alt="">
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        var certificates = {
+          'aws-cloud-practitioner': {
+            title: 'AWS Certified Cloud Practitioner | CLF-C02',
+            image: 'images/cert-aws-cloud-practitioner.png'
+          },
+          'oracle-java-foundations': {
+            title: 'Oracle Java Foundations',
+            image: 'images/cert-oracle-java-foundations.png'
+          },
+          'prompt-engineering-ibm': {
+            title: 'Prompt Engineering | IBM Skills',
+            image: 'images/cert-prompt-engineering-ibm.png'
+          },
+          'system-design-scaler': {
+            title: 'System Design | Scaler',
+            image: 'images/cert-system-design-scaler.png'
+          },
+          'nptel-design-thinking': {
+            title: 'NPTEL in Design Thinking',
+            image: 'images/cert-nptel-design-thinking.png'
+          },
+          'hackerrank-sql': {
+            title: 'SQL Intermediate | HackerRank',
+            image: 'images/cert-hackerrank-sql.png'
+          }
+        };
+        var certificate = certificates[new URLSearchParams(window.location.search).get('id')];
+
+        if (!certificate) {
+          window.location.replace('index.html#certifications-section');
+          return;
+        }
+
+        document.getElementById('certificate-title').textContent = certificate.title;
+        var image = document.getElementById('certificate-image');
+        image.src = certificate.image;
+        image.alt = certificate.title;
+        document.title = certificate.title + ' | Bavithra R';
+      }());
+    </script>
+  </body>
+</html>
